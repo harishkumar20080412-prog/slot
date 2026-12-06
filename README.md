@@ -1,10 +1,10 @@
-# Ex02 Time Table
-## Date:
+# Ex02 Time Table:
 
-## AIM
+
+## AIM:
 To write a html webpage page to display your slot timetable.
 
-## ALGORITHM
+## ALGORITHM:
 ### STEP 1
 Create a Django-admin Interface.
 
@@ -26,10 +26,13 @@ Add your course schedule using ```<td>``` tag.
 ### STEP 6
 Execute the program using runserver command.
 
-## PROGRAM
+## PROGRAM:
 
 
-## OUTPUT
+## OUTPUT:
+
+<img width="1546" height="917" alt="image" src="https://github.com/user-attachments/assets/42597384-f5c0-4118-95e2-5b148f14ac67" />
+
 
 
 ## RESULT
