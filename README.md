@@ -28,6 +28,70 @@ Execute the program using runserver command.
 
 ## PROGRAM:
 
+~~~
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Slot Timetable</title>
+</head>
+<body>
+
+<h2 align="center">Harish K</h2>
+
+<table border="1" align="center" cellpadding="12">
+    <tr>
+        <th>Day</th>
+        <th>Slot 1</th>
+        <th>Slot 2</th>
+        <th>Slot 3</th>
+        <th>Slot 4</th>
+    </tr>
+
+    <tr>
+        <td>Monday</td>
+        <td>Python</td>
+        <td>Maths</td>
+        <td>English</td>
+        <td>DBMS</td>
+    </tr>
+
+    <tr>
+        <td>Tuesday</td>
+        <td>Java</td>
+        <td>Python</td>
+        <td>Maths</td>
+        <td>DBMS</td>
+    </tr>
+
+    <tr>
+        <td>Wednesday</td>
+        <td>English</td>
+        <td>Java</td>
+        <td>Python</td>
+        <td>Maths</td>
+    </tr>
+
+    <tr>
+        <td>Thursday</td>
+        <td>DBMS</td>
+        <td>Java</td>
+        <td>English</td>
+        <td>Python</td>
+    </tr>
+
+    <tr>
+        <td>Friday</td>
+        <td>Maths</td>
+        <td>DBMS</td>
+        <td>Java</td>
+        <td>English</td>
+    </tr>
+</table>
+
+</body>
+</html>
+~~~
 
 ## OUTPUT:
 
